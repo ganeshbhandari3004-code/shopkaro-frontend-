@@ -1,0 +1,78 @@
+
+---
+
+## 3️⃣ `index.html`
+📄 File path:  
+`shopkaro-frontend/index.html`
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopKaro - Online Shopping</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <nav>
+      <div class="logo">🛒 ShopKaro</div>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#products">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+      </ul>
+      <div class="user-menu">
+        <div class="cart-icon" onclick="toggleCart()">
+          🛍️ <span id="cartCount">0</span>
+        </div>
+        <button onclick="handleAuth()">Login</button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>Welcome to ShopKaro</h1>
+    <p>India's Best Online Shopping Destination</p>
+    <div class="search-bar">
+      <input type="text" id="searchInput" placeholder="Search products..." />
+      <button onclick="searchProducts()">Search</button>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section id="categories">
+    <h2>Shop by Category</h2>
+    <div id="categoryGrid"></div>
+  </section>
+
+  <!-- Products -->
+  <section id="products">
+    <h2>Featured Products</h2>
+    <div id="productGrid"></div>
+  </section>
+
+  <!-- Cart Modal -->
+  <div id="cartModal" class="modal">
+    <div class="modal-content">
+      <h2>Your Cart</h2>
+      <div id="cartItems"></div>
+      <div>
+        <h3>Total: ₹<span id="cartTotal">0</span></h3>
+        <button onclick="checkout()">Checkout</button>
+      </div>
+      <button onclick="toggleCart()">Close</button>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2024 ShopKaro. All rights reserved.</p>
+  </footer>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
